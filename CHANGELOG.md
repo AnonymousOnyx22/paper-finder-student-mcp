@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.10
+
+- Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
 
 - New `format_citations` tool turns up to 10 DOIs or OpenAlex ids into a reference list in one call, in APA, MLA, Chicago, Harvard, IEEE or BibTeX. The references come back sorted, except IEEE, which keeps your order, and unknown papers are listed as not found.
 - `format_citation` now also accepts the styles `chicago`, `harvard` and `ieee`. The existing `apa`, `mla` and `bibtex` styles give the same output as before.

@@ -1,6 +1,6 @@
 {
   "name": "paper-finder-student-mcp",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Academic paper search MCP server. Search scholarly papers and sort them by citations or date, keep only the papers whose title matches, keep only one kind of paper, page through the results with a total count, list the papers of one author, do a citation lookup by DOI, find open access copies and related papers through OpenAlex, and list the papers a paper cites. No API key needed.",
   "type": "module",
   "main": "build/src/index.js",
@@ -84,12 +84,12 @@
   },
   "mcpName": "io.github.AnonymousOnyx22/paper-finder-student-mcp",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
-    "typescript": "^5.6.0",
-    "vitest": "^5.0.5"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
