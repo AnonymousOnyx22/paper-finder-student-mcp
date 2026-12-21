@@ -1,6 +1,6 @@
 {
   "name": "paper-finder-student-mcp",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Academic paper search MCP server. Search scholarly papers and sort them by citations or date, keep only the papers whose title matches, keep only one kind of paper, page through the results with a total count, list the papers of one author, do a citation lookup by DOI, find open access copies and related papers through OpenAlex, and list the papers a paper cites. No API key needed.",
   "type": "module",
   "main": "build/src/index.js",
@@ -70,7 +70,13 @@
     "cursor",
     "student",
     "education",
-    "research"
+    "research",
+    "mcp-server",
+    "model-context-protocol",
+    "claude-desktop",
+    "claude-code",
+    "chatgpt",
+    "windsurf"
   ],
   "author": "AnonymousOnyx22",
   "license": "MIT",
@@ -78,7 +84,7 @@
     "type": "git",
     "url": "git+https://github.com/AnonymousOnyx22/paper-finder-student-mcp.git"
   },
-  "homepage": "https://github.com/AnonymousOnyx22/paper-finder-student-mcp#readme",
+  "homepage": "https://brightspacemcp.com/more-mcps/",
   "bugs": {
     "url": "https://github.com/AnonymousOnyx22/paper-finder-student-mcp/issues"
   },
