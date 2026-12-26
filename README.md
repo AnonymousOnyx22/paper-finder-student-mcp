@@ -24,6 +24,8 @@ Students often type things like 'find 5 sources for my essay on spaced repetitio
 
 3. **Format the reference.** Ask: "Give me the APA citation for this paper." This uses `format_citation`, and it also does MLA, Chicago, Harvard, IEEE and BibTeX.
 
+> This MCP server is 100% free and open source. Browse all 14 free student tools at [brightspacemcp.com/more-mcps](https://brightspacemcp.com/more-mcps), or get 24/7 phone alerts & live calendar sync with the optional [$9 CAD Semester Pass](https://brightspacemcp.com/pro/).
+
 ## Install
 
 [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=paper-finder&config=eyJ0eXBlIjoic3RkaW8iLCJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsInBhcGVyLWZpbmRlci1zdHVkZW50LW1jcCJdfQ==) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](vscode:mcp/install?%7B%22name%22%3A%22paper-finder%22%2C%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22paper-finder-student-mcp%22%5D%7D)
